@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffe784"/>
+      <stop offset="0.631" stop-color="#ffcb3b"/>
+      <stop offset="0.857" stop-color="#ffc628"/>
+      <stop offset="1" stop-color="#ffa700"/>
+    </radialGradient>
+  </defs>
+  <g id="Level_4" data-name="Level 4" transform="translate(0)">
+    <path id="Path_16760" data-name="Path 16760" d="M36,18A18,18,0,1,1,18,0,18,18,0,0,1,36,18" transform="translate(0 0)" fill="url(#radial-gradient)"/>
+    <path id="Path_16738" data-name="Path 16738" d="M310.7,16.084a1.59,1.59,0,1,1,1.59,1.59,1.59,1.59,0,0,1-1.59-1.59" transform="translate(-302.406 -2.273)" fill="#272525"/>
+    <path id="Path_16739" data-name="Path 16739" d="M329.947,16.084a1.59,1.59,0,1,1,1.59,1.59,1.59,1.59,0,0,1-1.59-1.59" transform="translate(-305.424 -2.273)" fill="#272525"/>
+    <path id="Path_16740" data-name="Path 16740" d="M330.088,24.921a10.137,10.137,0,0,1-19.355,0" transform="translate(-302.41 -3.909)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+    <line id="Line_2194" data-name="Line 2194" x1="1.846" y2="0.883" transform="translate(7.246 20.571)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+    <line id="Line_2201" data-name="Line 2201" x2="1.846" y2="0.883" transform="translate(26.909 20.571)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+  </g>
+</svg>

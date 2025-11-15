@@ -1,4 +1,23 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"hello_world": "Hello, {name} from en!"
+	"hello_world": "Hello, {name} from en!",
+	"title_satisfaction": "Rate Satisfaction",
+	"page_satisfaction": {
+		"section_rate": {
+			"title": "Please rate your satisfaction",
+			"score1": "Awful",
+			"score2": "Bad",
+			"score3": "Fair",
+			"score4": "Good",
+			"score5": "Great",
+			"label_comment": "Additional suggestions (if any)",
+			"placeholder_comment": "Please provide details for us to improve.",
+			"btn_submit": "Submit",
+			"error_message_rate": "Please select a satisfaction rating"
+		},
+		"section_done": {
+			"heading_text": "Thank you.",
+			"desc_text": "Your feedback is very valuable to us.\nWe will use your feedback to improve our services to better meet customer needs."
+		}
+	}
 }

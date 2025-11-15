@@ -1,0 +1,27 @@
+<svg id="Level_4" data-name="Level 4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffe784"/>
+      <stop offset="0.631" stop-color="#ffcb3b"/>
+      <stop offset="0.857" stop-color="#ffc628"/>
+      <stop offset="1" stop-color="#ffa700"/>
+    </radialGradient>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_14408" data-name="Rectangle 14408" width="7.862" height="6.599" fill="#ff464c"/>
+    </clipPath>
+  </defs>
+  <path id="Path_16761" data-name="Path 16761" d="M36,18A18,18,0,1,1,18,0,18,18,0,0,1,36,18" transform="translate(0 0)" fill="url(#radial-gradient)"/>
+  <path id="Path_16754" data-name="Path 16754" d="M430.376,24.921a10.137,10.137,0,0,1-19.356,0" transform="translate(-402.698 -3.909)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+  <line id="Line_2198" data-name="Line 2198" x1="1.846" y2="0.883" transform="translate(7.245 20.571)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+  <line id="Line_2199" data-name="Line 2199" x2="1.846" y2="0.883" transform="translate(26.909 20.571)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+  <g id="Group_26900" data-name="Group 26900" transform="translate(5.074 10.057)">
+    <g id="Group_26899" data-name="Group 26899" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Path_16762" data-name="Path 16762" d="M3.935,6.6a.934.934,0,0,1-.6-.214q-.763-.625-1.5-1.267c-.09-.078-.187-.157-.288-.238A3.115,3.115,0,0,1,.013,2.194,2.45,2.45,0,0,1,3.165.107,2.5,2.5,0,0,1,3.935.5,2.459,2.459,0,0,1,6.564.289l0,0a2.471,2.471,0,0,1,1.3,2.05A2.618,2.618,0,0,1,6.778,4.456c-.3.272-.607.54-.916.8q-.657.565-1.326,1.121a.939.939,0,0,1-.6.218" transform="translate(0 0)" fill="#ff464c"/>
+    </g>
+  </g>
+  <g id="Group_26901" data-name="Group 26901" transform="translate(23.063 10.057)">
+    <g id="Group_26899-2" data-name="Group 26899" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Path_16762-2" data-name="Path 16762" d="M3.935,6.6a.934.934,0,0,1-.6-.214q-.763-.625-1.5-1.267c-.09-.078-.187-.157-.288-.238A3.115,3.115,0,0,1,.013,2.194,2.45,2.45,0,0,1,3.165.107,2.5,2.5,0,0,1,3.935.5,2.459,2.459,0,0,1,6.564.289l0,0a2.471,2.471,0,0,1,1.3,2.05A2.618,2.618,0,0,1,6.778,4.456c-.3.272-.607.54-.916.8q-.657.565-1.326,1.121a.939.939,0,0,1-.6.218" transform="translate(0 0)" fill="#ff464c"/>
+    </g>
+  </g>
+</svg>

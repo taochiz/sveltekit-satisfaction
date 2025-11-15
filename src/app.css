@@ -1,2 +1,16 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
+
+.layout {
+	@apply flex h-screen max-h-screen min-h-screen w-full flex-col items-center overflow-auto bg-[#F5F5F7] px-[20px] pt-[5rem];
+}
+.layout header {
+	@apply fixed top-0 z-10 flex h-[55px] w-full items-center justify-center px-3 py-2;
+	box-shadow: 0px 6px 6px #00000029;
+}
+.layout header img.logo {
+	@apply h-[36px] object-cover;
+}
+.layout main {
+	@apply relative flex h-[calc(100%-1rem)] w-full flex-col gap-y-5 overflow-auto rounded-[30px] bg-[#FFFFFF] p-[20px];
+}

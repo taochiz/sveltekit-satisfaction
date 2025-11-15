@@ -1,0 +1,14 @@
+<svg id="Level_2" data-name="Level 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffe784"/>
+      <stop offset="0.631" stop-color="#ffcb3b"/>
+      <stop offset="0.857" stop-color="#ffc628"/>
+      <stop offset="1" stop-color="#ffa700"/>
+    </radialGradient>
+  </defs>
+  <path id="Path_16758" data-name="Path 16758" d="M36,18A18,18,0,1,1,18,0,18,18,0,0,1,36,18" transform="translate(0 0)" fill="url(#radial-gradient)"/>
+  <path id="Path_16742" data-name="Path 16742" d="M110.129,16.084a1.59,1.59,0,1,1,1.59,1.59,1.59,1.59,0,0,1-1.59-1.59" transform="translate(-101.831 -2.273)" fill="#272525"/>
+  <path id="Path_16743" data-name="Path 16743" d="M129.372,16.084a1.59,1.59,0,1,1,1.59,1.59,1.59,1.59,0,0,1-1.59-1.59" transform="translate(-104.849 -2.273)" fill="#272525"/>
+  <path id="Path_16744" data-name="Path 16744" d="M111.3,29.02a9.5,9.5,0,0,1,17.435,0" transform="translate(-102.014 -3.654)" fill="none" stroke="#272525" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.545"/>
+</svg>
